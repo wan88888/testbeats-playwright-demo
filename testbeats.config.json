@@ -1,0 +1,12 @@
+{
+  "api_key": "${TEST_BEATS_API_KEY}",
+  "project": "test1",
+  "run": "playwright-demo",
+  "results": [
+    {
+      "type": "junit",
+      "files": ["test-results/junit.xml"]
+    }
+  ],
+  "targets": []
+}
